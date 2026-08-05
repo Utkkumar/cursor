@@ -1,0 +1,137 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+		0C5035BF4FB4478B8B765619 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 96258B3670214189BF7025EE; };
+		A875A9431F6F4784B94EF08C /* DiceLockApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 729708EDCDE14DE887054481; };
+		64797BC026A446678B13C046 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1DA1B9504DF94CBF960BD389; };
+		5BC74BEA52F542128F00DA13 /* AppServices.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC9D829B601543F6AF706497; };
+		D45FDF1A6D6648048F45B9F8 /* DataRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 231F2A64C3ED4680832E409E; };
+		E616F4500C604462A01B5A55 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = AEC7A8DACD9D4EFC86AF86F9; };
+		B32B1FBE7A4F4BB6B69CD05E /* AppViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = FDA13DB18DAC4A8AA65E7F65; };
+		B9620CFCEE274EBD970A6A54 /* HomeViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8610B1D9A9044E3E96E0273F; };
+		91C848242B554DC9A1937A01 /* OnboardingViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB401188FBAD47C19A7F89FD; };
+		7B1D68AB6730451EB3AE31B5 /* SetupViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = D78F58B87C6243EB921B41A5; };
+		A8176D9F25354D978033EAA1 /* FeatureViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = BD94EB5CD8C74F208A2822CC; };
+		11E286C480B84C628C140BC5 /* DiceLockTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = CDC4416AC38D46D0BFE3A91B; };
+		8334F428CA394E7CB1CC5D40 /* Assets in Resources */ = {isa = PBXBuildFile; fileRef = D5020A49DABC4AF89B603D2C; };
+
+		F0535C4D50724BEEBB95DA7E /* DiceLock.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = DiceLock.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		E4CA3895C6984FB29BEF564A /* DiceLockTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = DiceLockTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		96258B3670214189BF7025EE /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "DiceLock/ContentView.swift"; sourceTree = SOURCE_ROOT; };
+		729708EDCDE14DE887054481 /* DiceLockApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "DiceLock/DiceLockApp.swift"; sourceTree = SOURCE_ROOT; };
+		1DA1B9504DF94CBF960BD389 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "DiceLock/Models/Models.swift"; sourceTree = SOURCE_ROOT; };
+		FC9D829B601543F6AF706497 /* AppServices.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "DiceLock/Services/AppServices.swift"; sourceTree = SOURCE_ROOT; };
+		231F2A64C3ED4680832E409E /* DataRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "DiceLock/Services/DataRepository.swift"; sourceTree = SOURCE_ROOT; };
+		AEC7A8DACD9D4EFC86AF86F9 /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "DiceLock/Theme/Theme.swift"; sourceTree = SOURCE_ROOT; };
+		FDA13DB18DAC4A8AA65E7F65 /* AppViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "DiceLock/ViewModels/AppViewModel.swift"; sourceTree = SOURCE_ROOT; };
+		8610B1D9A9044E3E96E0273F /* HomeViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "DiceLock/Views/Home/HomeViews.swift"; sourceTree = SOURCE_ROOT; };
+		BB401188FBAD47C19A7F89FD /* OnboardingViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "DiceLock/Views/Onboarding/OnboardingViews.swift"; sourceTree = SOURCE_ROOT; };
+		D78F58B87C6243EB921B41A5 /* SetupViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "DiceLock/Views/Setup/SetupViews.swift"; sourceTree = SOURCE_ROOT; };
+		BD94EB5CD8C74F208A2822CC /* FeatureViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "DiceLock/Views/Statistics/FeatureViews.swift"; sourceTree = SOURCE_ROOT; };
+		CDC4416AC38D46D0BFE3A91B /* DiceLockTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "DiceLockTests/DiceLockTests.swift"; sourceTree = SOURCE_ROOT; };
+		D5020A49DABC4AF89B603D2C /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "DiceLock/Resources/Assets.xcassets"; sourceTree = SOURCE_ROOT; };
+		C641A04066944B06829CD806 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "DiceLock/Info.plist"; sourceTree = SOURCE_ROOT; };
+
+		0B2D446D7A9D4686950B843C /* Products */ = {isa = PBXGroup; children = (F0535C4D50724BEEBB95DA7E /* DiceLock.app */, E4CA3895C6984FB29BEF564A /* DiceLockTests.xctest */, ); name = Products; sourceTree = "<group>"; };
+		126799264EB145759CE8871B /* DiceLock */ = {isa = PBXGroup; children = (96258B3670214189BF7025EE /* ContentView.swift */, 729708EDCDE14DE887054481 /* DiceLockApp.swift */, 1DA1B9504DF94CBF960BD389 /* Models.swift */, FC9D829B601543F6AF706497 /* AppServices.swift */, 231F2A64C3ED4680832E409E /* DataRepository.swift */, AEC7A8DACD9D4EFC86AF86F9 /* Theme.swift */, FDA13DB18DAC4A8AA65E7F65 /* AppViewModel.swift */, 8610B1D9A9044E3E96E0273F /* HomeViews.swift */, BB401188FBAD47C19A7F89FD /* OnboardingViews.swift */, D78F58B87C6243EB921B41A5 /* SetupViews.swift */, BD94EB5CD8C74F208A2822CC /* FeatureViews.swift */, D5020A49DABC4AF89B603D2C, C641A04066944B06829CD806, ); name = DiceLock; sourceTree = "<group>"; };
+		074F216DB94B452996003512 /* DiceLockTests */ = {isa = PBXGroup; children = (CDC4416AC38D46D0BFE3A91B /* DiceLockTests.swift */, ); name = DiceLockTests; sourceTree = "<group>"; };
+		6FA053314C974BC881527C5C = {isa = PBXGroup; children = (126799264EB145759CE8871B, 074F216DB94B452996003512, 0B2D446D7A9D4686950B843C, ); sourceTree = "<group>"; };
+
+		EE6E7408BC1E43DEB00250C2 /* DiceLock */ = {isa = PBXNativeTarget; buildConfigurationList = 7476DBE76A7A44A69DEC05C0; buildPhases = (12AF67DC8CDA4D50AE330F6B, 000665E086464BEAA298AE97, 3B3C912FE66843FA90F38525, ); buildRules = ( ); dependencies = ( ); name = DiceLock; productName = DiceLock; productReference = F0535C4D50724BEEBB95DA7E; productType = "com.apple.product-type.application"; };
+		D46DC910A06F4F32BE84F7FD /* DiceLockTests */ = {isa = PBXNativeTarget; buildConfigurationList = 35429617DEDF4947A1E47212; buildPhases = (5B5D980ABAA84A25A8C0F5B4, E567C0F5631C4EBD899EADC1, ); buildRules = ( ); dependencies = (9C540D35657C4BFC9A36C4E4, ); name = DiceLockTests; productName = DiceLockTests; productReference = E4CA3895C6984FB29BEF564A; productType = "com.apple.product-type.bundle.unit-test"; };
+		8160C167A9544118928123BD /* Project object */ = {isa = PBXProject; attributes = {BuildIndependentTargetsInParallel = 1; LastSwiftUpdateCheck = 1600; LastUpgradeCheck = 1600; }; buildConfigurationList = 87195BEB0C6544B3AA57DD70; compatibilityVersion = "Xcode 14.0"; developmentRegion = en; hasScannedForEncodings = 0; knownRegions = (en, Base, ); mainGroup = 6FA053314C974BC881527C5C; productRefGroup = 0B2D446D7A9D4686950B843C; projectDirPath = ""; projectRoot = ""; targets = (EE6E7408BC1E43DEB00250C2, D46DC910A06F4F32BE84F7FD, ); };
+		12AF67DC8CDA4D50AE330F6B /* Sources */ = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (0C5035BF4FB4478B8B765619, A875A9431F6F4784B94EF08C, 64797BC026A446678B13C046, 5BC74BEA52F542128F00DA13, D45FDF1A6D6648048F45B9F8, E616F4500C604462A01B5A55, B32B1FBE7A4F4BB6B69CD05E, B9620CFCEE274EBD970A6A54, 91C848242B554DC9A1937A01, 7B1D68AB6730451EB3AE31B5, A8176D9F25354D978033EAA1, ); runOnlyForDeploymentPostprocessing = 0; };
+		3B3C912FE66843FA90F38525 /* Resources */ = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (8334F428CA394E7CB1CC5D40, ); runOnlyForDeploymentPostprocessing = 0; };
+		000665E086464BEAA298AE97 /* Frameworks */ = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = ( ); runOnlyForDeploymentPostprocessing = 0; };
+		5B5D980ABAA84A25A8C0F5B4 /* Sources */ = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (11E286C480B84C628C140BC5, ); runOnlyForDeploymentPostprocessing = 0; };
+		E567C0F5631C4EBD899EADC1 /* Frameworks */ = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = ( ); runOnlyForDeploymentPostprocessing = 0; };
+		9C540D35657C4BFC9A36C4E4 = {isa = PBXTargetDependency; target = EE6E7408BC1E43DEB00250C2; targetProxy = 7DA2F58EE0E0421588465536; };
+		7DA2F58EE0E0421588465536 = {isa = PBXContainerItemProxy; containerPortal = 8160C167A9544118928123BD; proxyType = 1; remoteGlobalIDString = EE6E7408BC1E43DEB00250C2; remoteInfo = DiceLock; };
+
+		C6817EE89EF14CD4BE3B8E74 /* Debug */ = {isa = XCBuildConfiguration; buildSettings = {
+ALWAYS_SEARCH_USER_PATHS = NO;
+CLANG_ENABLE_MODULES = YES;
+IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+SDKROOT = iphoneos;
+SWIFT_VERSION = 5.0;
+SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+};
+name = Debug;
+};
+		368E3E94DA0D4183817EBC69 /* Release */ = {isa = XCBuildConfiguration; buildSettings = {
+ALWAYS_SEARCH_USER_PATHS = NO;
+CLANG_ENABLE_MODULES = YES;
+IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+SDKROOT = iphoneos;
+SWIFT_VERSION = 5.0;
+SWIFT_COMPILATION_MODE = wholemodule;
+};
+name = Release;
+};
+		1A7CE1956EAD4D75A3AE09D7 /* Debug */ = {isa = XCBuildConfiguration; buildSettings = {
+ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+CODE_SIGN_STYLE = Automatic;
+CURRENT_PROJECT_VERSION = 1;
+DEVELOPMENT_TEAM = "";
+GENERATE_INFOPLIST_FILE = NO;
+INFOPLIST_FILE = DiceLock/Info.plist;
+LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks");
+MARKETING_VERSION = 1.0.0;
+PRODUCT_BUNDLE_IDENTIFIER = com.dicelock.ios;
+PRODUCT_NAME = "$(TARGET_NAME)";
+SWIFT_EMIT_LOC_STRINGS = YES;
+TARGETED_DEVICE_FAMILY = "1,2";
+SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+};
+name = Debug;
+};
+		D617BA7CE74345358B36D668 /* Release */ = {isa = XCBuildConfiguration; buildSettings = {
+ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+CODE_SIGN_STYLE = Automatic;
+CURRENT_PROJECT_VERSION = 1;
+DEVELOPMENT_TEAM = "";
+GENERATE_INFOPLIST_FILE = NO;
+INFOPLIST_FILE = DiceLock/Info.plist;
+LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks");
+MARKETING_VERSION = 1.0.0;
+PRODUCT_BUNDLE_IDENTIFIER = com.dicelock.ios;
+PRODUCT_NAME = "$(TARGET_NAME)";
+SWIFT_EMIT_LOC_STRINGS = YES;
+TARGETED_DEVICE_FAMILY = "1,2";
+VALIDATE_PRODUCT = YES;
+};
+name = Release;
+};
+		E87160F487814472AE767E9C /* Debug */ = {isa = XCBuildConfiguration; buildSettings = {
+BUNDLE_LOADER = "$(TEST_HOST)";
+CODE_SIGN_STYLE = Automatic;
+GENERATE_INFOPLIST_FILE = YES;
+IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+PRODUCT_BUNDLE_IDENTIFIER = com.dicelock.ios.tests;
+PRODUCT_NAME = "$(TARGET_NAME)";
+TEST_HOST = "$(BUILT_PRODUCTS_DIR)/DiceLock.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/DiceLock";
+};
+name = Debug;
+};
+		97B7F7A8D6194E2D87AC4DB6 /* Release */ = {isa = XCBuildConfiguration; buildSettings = {
+BUNDLE_LOADER = "$(TEST_HOST)";
+CODE_SIGN_STYLE = Automatic;
+GENERATE_INFOPLIST_FILE = YES;
+IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+PRODUCT_BUNDLE_IDENTIFIER = com.dicelock.ios.tests;
+PRODUCT_NAME = "$(TARGET_NAME)";
+TEST_HOST = "$(BUILT_PRODUCTS_DIR)/DiceLock.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/DiceLock";
+};
+name = Release;
+};
+		87195BEB0C6544B3AA57DD70 = {isa = XCConfigurationList; buildConfigurations = (C6817EE89EF14CD4BE3B8E74, 368E3E94DA0D4183817EBC69, ); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		7476DBE76A7A44A69DEC05C0 = {isa = XCConfigurationList; buildConfigurations = (1A7CE1956EAD4D75A3AE09D7, D617BA7CE74345358B36D668, ); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		35429617DEDF4947A1E47212 = {isa = XCConfigurationList; buildConfigurations = (E87160F487814472AE767E9C, 97B7F7A8D6194E2D87AC4DB6, ); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+	};
+	rootObject = 8160C167A9544118928123BD;
+}
