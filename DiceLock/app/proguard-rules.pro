@@ -1,0 +1,2 @@
+-keep class com.dicelock.data.local.db.** { *; }
+-keepclassmembers class * extends androidx.room.RoomDatabase { *; }
